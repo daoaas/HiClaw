@@ -1,0 +1,11 @@
+# Repo-local Codex additions for this workspace.
+# `setup-project-codex.sh` links local skills into `~/.codex/skills` and
+# marks this project as trusted so future Codex sessions can discover them.
+#
+# Keep shared/global MCPs such as `context7`, `github`, `linear`, or `notion`
+# in `~/.codex/config.toml`.
+#
+# No repo-local MCP server is registered by default here yet. For this project,
+# the repo's own docs, scripts, `Makefile`, and integration tests are the main
+# development interface, and those are captured in the local `hiclaw-repo-dev`
+# skill.
